@@ -1,17 +1,17 @@
-package com.zhy.samplereturn;
+package com.zhy.sampleoverload;
 
 public class SampleOverload {
     static void meth(short x, int y) {
-        System.out.println("meth(short, int)‚ªŒÄ‚Ño‚µ‚³‚ê‚Ü‚µ‚½B");
+        System.out.println("meth(short, int)ï¿½ï¿½ï¿½Ä‚Ñoï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½ï¿½B");
     }
 
     static void meth(int x, short y) {
-        System.out.println("meth(int, short)‚ªŒÄ‚Ño‚µ‚³‚ê‚Ü‚µ‚½B");
+        System.out.println("meth(int, short)ï¿½ï¿½ï¿½Ä‚Ñoï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ü‚ï¿½ï¿½ï¿½ï¿½B");
     }
 
     public static void main(String[] args) {
         byte b1 = 1, b2 = 2;
-        // ƒRƒ“ƒpƒCƒ‹ƒGƒ‰[‚Æ‚È‚éFmeth(short, int) ‚Æ meth(int, short)‚ª—¼•û“K‡‚µ‚Ü‚·
+        // ï¿½Rï¿½ï¿½ï¿½pï¿½Cï¿½ï¿½ï¿½Gï¿½ï¿½ï¿½[ï¿½Æ‚È‚ï¿½Fmeth(short, int) ï¿½ï¿½ meth(int, short)ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Kï¿½ï¿½ï¿½ï¿½ï¿½Ü‚ï¿½
         //meth(b1, b2);
     }
 }

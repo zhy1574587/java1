@@ -1,9 +1,9 @@
-package com.zhy.inc;
+package com.zhy.sampleinc;
 
 
 
 /*
-@ƒCƒ“ƒNƒŠƒƒ“ƒg‚ÆƒfƒNƒŠƒƒ“ƒg
+ï¿½@ï¿½Cï¿½ï¿½ï¿½Nï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½gï¿½Æƒfï¿½Nï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½g
 */
 
 class Inc04 {
