@@ -1,37 +1,37 @@
-package com.zhy;
+package com.zhy.Ex;
 
 public class MethodEx0118 {
-    //–â‘è‚P
+    //å•é¡Œï¼‘
     static void greet() {
         System.out.println("Hello");
     }
 
-    //–â‘è‚Q
+    //å•é¡Œï¼’
     public static void printMessage(String str) {
         System.out.println(str);
     }
 
-    //–â‘è‚R
+    //å•é¡Œï¼“
     public static double convert(double d) {
         return (int)d * 100 / 100.0;
     }
 
-    //–â‘è‚S
+    //å•é¡Œï¼”
     public static double avg(int x, int y) {
         return convert((x + y) / 2);
     }
 
-    //–â‘è‚T
+    //å•é¡Œï¼•
     public static double avg(int x, int y, int z) {
         return convert((x + y + z) / 3);
     }
 
-    //–â‘è‚U
+    //å•é¡Œï¼–
     public static double avg(int a, int b, int c, int d) {
         return convert((a + b + c + d) / 4);
     }
 
-    //–â‘è‚V
+    //å•é¡Œï¼—
     public static double avg(int... array) {
         int sum = 0;
         
@@ -42,12 +42,12 @@ public class MethodEx0118 {
         return convert(sum / array.length);
     }
 
-    //–â‘è‚W
+    //å•é¡Œï¼˜
     public static boolean is_evenNumber(int x) {
         return (x % 2 == 0);
     }
 
-    //–â‘è‚X
+    //å•é¡Œï¼™
     public static int fact(int x) {
         int result = 0;
 
@@ -58,7 +58,7 @@ public class MethodEx0118 {
         return result;
     }
 
-    //–â‘è‚P‚O
+    //å•é¡Œï¼‘ï¼
     static int diff(int[] array) {
         int max = array[0];
         int min = array[0];
@@ -76,14 +76,14 @@ public class MethodEx0118 {
         return max - min;
     }
 
-    //–â‘è‚P‚P
+    //å•é¡Œï¼‘ï¼‘
     static int[] arrayCopy(int[] oldArray) {
         int[] newArray;
         newArray = oldArray;
         return newArray;
     }
 
-    //–â‘è‚P‚Q
+    //å•é¡Œï¼‘ï¼’
     static int[] removeValue(int[] array, int x) {
         int[] result;
         int count = 0;
@@ -94,6 +94,5 @@ public class MethodEx0118 {
             }
         }
     }
-
 
 }
